@@ -1,0 +1,14 @@
+{
+  "name": "DataService",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "DataService": {
+        "$path": "src/DataService"
+      },
+      "Example": {
+        "$path": "src/Example"
+      }
+    }
+  }
+}

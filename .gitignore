@@ -1,0 +1,6 @@
+src/DataService/ProfileStore.luau
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
